@@ -12,13 +12,11 @@ Optional paragraph for further explanation
 
 Example:  
 [feat]: Initiated App project  
-Created the skeleton code on iCode. 
+Created the skeleton of project. 
 
 ### Branch Name Format
-[app/server]/feature name  
+[FeatureName] 
 
 Example:
-[app]/sharerScreen
+[SearchBar]
 
-### Rebasing 
-$ git pull --rebase
