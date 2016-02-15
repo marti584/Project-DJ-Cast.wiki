@@ -15,8 +15,8 @@ Example:
 Created the skeleton of project. 
 
 ### Branch Name Format
-[FeatureName] 
+FeatureName
 
 Example:
-[SearchBar]
+SearchBar
 
